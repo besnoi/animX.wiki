@@ -188,7 +188,7 @@ Flips the animation along x-axis if `b` is some truthy value.
 
 Flips the animation along y-axis if `b` is some truthy value.
 
-### `exportSuccessful=Animation:exporToXML(filename)`
+### `exportSuccessful=Animation:exportToXML(filename)`
 
 Exports the animation to XML!
 
