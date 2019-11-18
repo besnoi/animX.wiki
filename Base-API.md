@@ -1,12 +1,3 @@
-### `animx.update(dt)`
-
-**Parameters**
-- `dt` : Delta-Time (from [`love.update`](https://love2d.org/wiki/love.update))
-
-**Sypnosis**
-
-- Automatically updates all [`Animation`](../wiki#animation-instance) instances you create without you manually having to update each of them on your own!
-
 <a name="animx.newAnimation"></a>
 
 ### `animation=animx.newAnimation(imageURL)`
@@ -148,6 +139,15 @@ onUpdate : `onUpdate`, `onTick`
 **Sypnosis**
 
 - Creates an actor from XML! However it returns not an [`Actor`](../wiki#actor) instance but simply a hashtable describing each of those animations each of which in turn is described as a set of quads! You'll most of the time call [`animx.newActor()`](#animx.newActor) to call this function indirectly
+
+### `animx.update(dt)`
+
+**Parameters**
+- `dt` : Delta-Time (from [`love.update`](https://love2d.org/wiki/love.update))
+
+**Sypnosis**
+
+- Automatically updates all [`Animation`](../wiki#animation-instance) instances you create without you manually having to update each of them on your own!
 
 ## Aliases
 
