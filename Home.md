@@ -37,36 +37,36 @@ An Animation instance is really just a set of quads with an interface that makes
 ### Animation Modes
 
 An animation instance must know not just how long should the animation run but also how many times or *cycles* should the animation run! This logic is defined by animation-modes.
-- There's [`once`](TODO) for executing once (which is on by default)- There's [`loop`](TODO) for executing an animation an infinite or limited number of times in a particular sense!
-- Then there's [`reverse`](TODO) which is same as `loop` but always in the reverse direction.
-- There's [`rewind`](TODO) which *rewinds* the animation after completion a given number of times!
-- And finally there's [`bounce`](TODO) which *bounces* the animation each time a cycle is complete! `rewind` and `bounce` may look familiar but the way they function are completely different!
+- There's [`once`](Animation-API#Animation.once) for executing once (which is on by default)- There's [`loop`](Animation-API#Animation.loop) for executing an animation an infinite or limited number of times in a particular sense!
+- Then there's [`reverse`](Animation-API#Animation.reverse) which is same as `loop` but always in the reverse direction.
+- There's [`rewind`](Animation-API#Animation.rewind) which *rewinds* the animation after completion a given number of times!
+- And finally there's [`bounce`](Animation-API#Animatoin.bounce) which *bounces* the animation each time a cycle is complete! `rewind` and `bounce` may look familiar but the way they function are completely different!
 
 ### Animation Handlers
 
 Animations generate events and *Animation Handlers* respond to these events! Casually speaking they are just callback functions!
 
-- There's [`onCycleOver`](TODO) which is called when an animation cycle is complete
+- There's [`onCycleOver`](Animation-API#Animation.onCycleOver) which is called when an animation cycle is complete
 
-- There's [`onAnimOver`](TODO) which is called when an entire animation is complete
+- There's [`onAnimOver`](Animation-API#Animation.onAnimOver) which is called when an entire animation is complete
 
-- There's [`onAnimStart`](TODO) which is called when an animation is just started!
+- There's [`onAnimStart`](Animation-API#Animation.onAnimStart) which is called when an animation is just started!
 
-- There's [`onAnimRestart`](TODO) which is called when an animation is restarted using [`Animation:restart`](TODO) interface!
+- There's [`onAnimRestart`](Animation-API#Animation.onAnimRestart) which is called when an animation is restarted using [`Animation:restart`](Animation-API#Animation.restart) interface!
 
-- There's [`onFrameChange`](TODO) which is called whenever current frame for the animation is changed
+- There's [`onFrameChange`](Animation-API#Animation.onFrameChange) which is called whenever current frame for the animation is changed
 
-- Finally there's [`onUpdate`](TODO) which is at every frame regardless of whether the animation is active/running or not
+- Finally there's [`onUpdate`](Animation-API#Animation.onUpdate) which is at every frame regardless of whether the animation is active/running or not
 
 > All these handlers take in an animation object as a parameter!
 
 ### Actor
 
-An actor (or Animated-Sprite as in SodaPop) is nothing but a group of animations! An actor can have multiple animations but only one animation can be displayed at a time. Further an actor can also act like a FSM in that it has in-built behaviour and logic for transitioning between states!
+An actor is nothing but a group of animations making transformations easier. They are very similar to an Animated-Sprite in SodaPop only difference being that they are much efficient! An actor can have multiple animations but only one animation can be displayed at a time. Further an actor can also act like a FSM in that it has in-built behaviour and logic for transitioning between states!
 
 
 ### Actor Handlers
 
 There's only one callback function for an actor:-
 
-- [`onSwitch`](TODO) which is called whenever an actor switches from one state/animation to another! The actor itself and the previous state are passed as arguments!
+- [`onSwitch`](Actor-API#Actor.onSwitch) which is called whenever an actor switches from one state/animation to another! The actor itself and the previous state are passed as arguments!
