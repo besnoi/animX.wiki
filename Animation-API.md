@@ -16,140 +16,137 @@ The addFrame concept was stolen from BartBes' animation library. Anyways what th
 
 <a name="Animation.onAnimOver"></a>
 
-### `animation=Animation:onAnimOver(fn)
+### `animation=Animation:onAnimOver(fn)`
 
 Handler `fn` called when an entire animation is over
 
 <a name="Animation.onCycleOver"></a>
 
-### `animation=Animation:onCycleOver(fn)
+### `animation=Animation:onCycleOver(fn)`
 
 Handler `fn` called when an animation cycle is over
 
 <a name="Animation.onAnimStart"></a>
 
-### `animation=Animation:onAnimStart(fn)
+### `animation=Animation:onAnimStart(fn)`
 
 Handler `fn` called when an animation is just started
 
 <a name="Animation.onAnimRestart"></a>
 
-### `animation=Animation:onAnimRestart(fn)
+### `animation=Animation:onAnimRestart(fn)`
 
 Handler `fn` called when an animation is restarted (using [`Animation:restart()`](#Animation.restart)
 
 <a name="Animation.onFrameChange"></a>
 
-### `animation=Animation:onChange(fn)
+### `animation=Animation:onChange(fn)`
 
 Handler `fn` called when an animation proceeds to new frame!
 
 <a name="Animation.onUpdate"></a>
 
-### `animation=Animation:onUpdate(fn)
+### `animation=Animation:onUpdate(fn)`
 
 Handler `fn` called at every frame regardless of whether the animation is running or not!
 
 <a name="Animation.rewind"></a>
 
-### `animation=Animation:rewind(times)
+### `animation=Animation:rewind(times)`
 
 Rewind the entire animation any number of times, (nil or negative)=>infinite
 
 <a name="Animation.bounce"></a>
 
-### `animation=Animation:bounce(times)
-function Animation:bounce(times)
-	self.mode={'bounce',times or 1}
-	return self
-end
+### `animation=Animation:bounce(times)`
+
 *Bounces* the animation each time a *cycle* is complete! `rewind` and `bounce` may look familiar but the way they function are completely different in that `rewind` does its job when the entire animation is over and not just a cycle (two cycles make up an animation for this context)! Also `bounce` by default reverses only once while `rewind` rewinds forever
 
 <a name="Animation.loop"></a>
 
-### `animation=Animation:loop(times,dir)
+### `animation=Animation:loop(times,dir)`
 
 Loops the animation in obverse or reverse direction (obverse by default) any number of times or infinitely (if `times` is nil or negative)
 
 <a name="Animation.reverse"></a>
 
-### `animation=Animation:reverse(times)
+### `animation=Animation:reverse(times)`
 
 Same as loop just direction is always reversed
 
 <a name="Animation.once"></a>
 
-### `animation=Animation:once()
+### `animation=Animation:once()`
 
 Executes an animation once in the obverse direction!
 
-### `noOfFrames=Animation:getSize()
+### `noOfFrames=Animation:getSize()`
 
 Gets the total number of frames in animation
 
-### `times=Animation:getTimes()
+### `times=Animation:getTimes()`
 
 Gets the total number of times the animation has been played
 
-### `curFrame=Animation:getCurrentFrame()
+### `curFrame=Animation:getCurrentFrame()`
 
 Gets the current Frame of the animation
 
-### `quad=Animation:getCurrentQuad()
+### `quad=Animation:getCurrentQuad()`
 
 Gets the current quad that's being rendered
 
 <a name="Animation.isActive"></a>
 
-### `isActive=Animation:isActive()
+### `isActive=Animation:isActive()`
 
 Gets whether or not is the animation active!
 
 <a name="Animation.getDimensions"></a>
 
-### `width,height=Animation:getDimensions()
+### `width,height=Animation:getDimensions()`
 
 Gets the dimensions of the current frame
 
 <a name="Animation.getWidth"></a>
 
-### `width=Animation:getWidth()
+### `width=Animation:getWidth()`
 
 Gets the width of the current frame
 
 <a name="Animation.getHeight"></a>
 
-### `height=Animation:getHeight()
+### `height=Animation:getHeight()`
 
 Gets the height of the current frame
 
 <a name="Animation.setStyle"></a>
 
-### `animation=Animation:setStyle(style)
+### `animation=Animation:setStyle(style)`
 
 Sets the style for the source/atlas of the animation! Basically `rough` or `smooth` each making it more or less pixelated!
 
-### `image=Animation:getAtlas()
+### `image=Animation:getAtlas()`
 
 Returns the source (image) for the animation
 
-### `animation=Animation:setAtlas(img)
+### `animation=Animation:setAtlas(img)`
 
 Sometimes you may want to change the atlas (maybe for something like character clothes) This function changes the texture for the animation
 
-### `animation=Animation:jumpToFrame(n)
+### `animation=Animation:jumpToFrame(n)`
 
 Sets the current frame as `n`!
 
 <a name="Animation.restart"></a>
 
-### `animation=Animation:restart()
+### `animation=Animation:restart()`
 
 Restarts the animation from where it was originally!
 
 <a name="Animation.stop"></a>
 
-### `animation=Animation:stop()
+### `animation=Animation:stop()`
 
 Stops the animation! Use `animation.active=false` if you don't want to trigger any callback!
 
