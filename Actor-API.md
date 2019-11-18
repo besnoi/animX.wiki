@@ -26,7 +26,7 @@ Starts the current animation for the actor!
 
 ### `actor=Actor:addAnimation(animName,param)`
 
-Adds a new animation `animName` for the actor defined by `param` which could either be a image name (an XML must exist in the same path by the name for that to work), or an [`Animation`](TODO#animation-instance) or a table defining a new animation exactly similar to the one expected in [`animx.newAnimation`](TODO#animx.newAnimation)!
+Adds a new animation `animName` for the actor defined by `param` which could either be a image name (an XML must exist in the same path by the name for that to work), or an [`Animation`](Animation-API#animation-instance) or a table defining a new animation exactly similar to the one expected in [`animx.newAnimation`](Base-API#animx.newAnimation)!
 
 ### `exportSuccessful=Actor.exportToXML(filename)`
 
@@ -56,7 +56,7 @@ Gets a table of all the states (animations basically). The order is undefined!
 
 ### `actor=Actor:loopAll()`
 
-Loops all the animations in the actor. See also [animation modes](TODO#animation-modes)! So you don't have to go through all animations and loop each one individually!
+Loops all the animations in the actor. See also [animation modes](Base-API#animation-modes)! So you don't have to go through all animations and loop each one individually!
 
 ### `name=Actor:getName()`
 
@@ -64,31 +64,31 @@ Returns the name of the current state/animation!
 
 ### `width,height=Actor:getDimensions()`
 
-Returns the dimensions of the quad for the current animation! Also see [`Animation:getDimensions()`](TODO#Animation.getDimension)
+Returns the dimensions of the quad for the current animation! Also see [`Animation:getDimensions()`](Animation-API#Animation.getDimension)
 
 ### `width=Actor:getWidth()`
 
-Returns the width of the quad for the current animation! Also see [`Animation:getWidth()`](TODO#Animation.getWidth)
+Returns the width of the quad for the current animation! Also see [`Animation:getWidth()`](Animation-API#Animation.getWidth)
 
 ### `height=Actor:getHeight()`
 
-Returns the height of the quad for the current animation! Also see [`Animation:getHeight()`](TODO#Animation.getHeight)
+Returns the height of the quad for the current animation! Also see [`Animation:getHeight()`](Animation-API#Animation.getHeight)
 
 ### `actor=Actor:setStyle(val)`
 
-Sets the style of the image for the current animation!  Also see [`Animation:setStyle()`](TODO#Animation.setStyle)
+Sets the style of the image for the current animation!  Also see [`Animation:setStyle()`](Animation-API#Animation.setStyle)
 
 ### `actor=Actor:flip(x,y)`
 
-Flips the current animation along given axes (boolean values). Also see [`Animation:flip()`](TODO#Animation.flip)
+Flips the current animation along given axes (boolean values). Also see [`Animation:flip()`](Animation-API#Animation.flip)
 
 ### `actor=Actor:flipX(b)`
 
-Flips the current animation along x-axis if `b` is some truthy value. Also see [`Animation:flipX()`](TODO#Animation.flipX)
+Flips the current animation along x-axis if `b` is some truthy value. Also see [`Animation:flipX()`](Animation-API#Animation.flipX)
 
 ### `actor=Actor:flipY(b)`
 
-Flips the current animation along y-axis if `b` is some truthy value. Also see [`Animation:flipY()`](TODO#Animation.flipY)
+Flips the current animation along y-axis if `b` is some truthy value. Also see [`Animation:flipY()`](Animation-API#Animation.flipY)
 
 
 ## Aliases
