@@ -10,10 +10,10 @@ Welcome to animX wiki! To help you not get lost here's the table of contents:-
 	- [Actor](#actor)
 	- [Actor handlers](#actor-handlers)
 - Documentation
-	- [animX.newAnimation](TODO#animx.newAnimation)
-	- [animX.newActor](TODO#animx.newAnimation)
-	- [Actor API](TODO)
-	- [Animation API](TODO)
+	- [animX.newAnimation](Base-API#animx.newAnimation)
+	- [animX.newActor](Base-API#animx.newAnimation)
+	- [Actor API](Actor-API)
+	- [Animation API](Animation-API)
 
 ### How animX works?
 
