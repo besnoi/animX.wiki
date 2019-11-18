@@ -1,5 +1,3 @@
-## Animation API
-
 ### `Animation:init()`
 
 An internal function to set internal variables for the animation to some default values!
@@ -10,7 +8,7 @@ Updates the animation! You would normally never update an animation manually and
 
 ### `Animation:render(...)`
 
-Renders the Animation based on given parameters. Basically [`love.draw`](TODO) parameters starting from `x`!
+Renders the Animation based on given parameters. Basically [`love.draw`](https://love2d.org/wiki/love.draw) parameters starting from `x`!
 
 ### `animation=Animation:addFrame(x,y,w,h,delay)
 
