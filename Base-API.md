@@ -1,5 +1,3 @@
-## Base API
-
 ### `animx.update(dt)`
 
 **Parameters**
