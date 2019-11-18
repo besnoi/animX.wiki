@@ -5,7 +5,7 @@
 
 **Sypnosis**
 
-- Automatically updates all [`Animation`](TODO#animation-instance) instances you create without you manually having to update each of them on your own!
+- Automatically updates all [`Animation`](../#animation-instance) instances you create without you manually having to update each of them on your own!
 
 <a name="animx.newAnimation"></a>
 
@@ -15,7 +15,7 @@
 - `imageURL` : The URL of the image for the animation
 
 **Returns**
-- An [`Animation`](TODO) instance
+- An [`Animation`](../#animation-instance) instance
 
 **Sypnosis**
 
@@ -30,7 +30,7 @@
 - Creates a new Animation from scratch! Doesn't mandate the existence of any XML file like the first overload (documented above)!
 
 **Returns**
-- An [`Animation`](TODO) instance
+- An [`Animation`](../#animation-instance) instance
 
 **Parameters**
 - <b>`params`</b> : A table of parameters. These parameters can be:-
@@ -106,7 +106,7 @@ onUpdate : `onUpdate`, `onTick`
 
 **Sypnosis**
 
-- Creates an animation from XML! However it returns not an [`Animation`](TODO) instance but simply a set of quads describing the animation. You'll most of the time call [`animx.newAnimation()`](#animx.newAnimation) to call this function indirectly
+- Creates an animation from XML! However it returns not an [`Animation`](../#animation-instance) instance but simply a set of quads describing the animation. You'll most of the time call [`animx.newAnimation()`](#animx.newAnimation) to call this function indirectly
 
 <a name="animx.newActor"></a>
 
@@ -116,7 +116,7 @@ onUpdate : `onUpdate`, `onTick`
 - `imageURL` : The URL of the image
 
 **Returns**
-- An [`Actor`](TODO) instance
+- An [`Actor`](../#actor) instance
 
 **Sypnosis**
 
@@ -130,11 +130,11 @@ onUpdate : `onUpdate`, `onTick`
 - `animations` : A table of animations
 
 **Returns**
-- An [`Actor`](TODO) instance
+- An [`Actor`](../#actor) instance
 
 **Sypnosis**
 
-- Creates a new Actor with given `animations` which is a table where each element in the array can either be an already-existing [`Animation`](TODO) instance or a "to-be-created" animation! See [`Actor:addAnimation()`](TODO#Actor.addAnimation) for more details! Also if no table is given then it creates an empty [`Actor`](TODO) (without any animations)!
+- Creates a new Actor with given `animations` which is a table where each element in the array can either be an already-existing [`Animation`](../#animation-instance) instance or a "to-be-created" animation! See [`Actor:addAnimation()`](Actor-API#Actor.addAnimation) for more details! Also if no table is given then it creates an empty [`Actor`](../#actor) (without any animations)!
 
 ### `animations=animx.newActorXML(image,metafile)`
 
@@ -147,7 +147,7 @@ onUpdate : `onUpdate`, `onTick`
 
 **Sypnosis**
 
-- Creates an actor from XML! However it returns not an [`Actor`](TODO) instance but simply a hashtable describing each of those animations each of which in turn is described as a set of quads! You'll most of the time call [`animx.newActor()`](#animx.newActor) to call this function indirectly
+- Creates an actor from XML! However it returns not an [`Actor`](../#actor) instance but simply a hashtable describing each of those animations each of which in turn is described as a set of quads! You'll most of the time call [`animx.newActor()`](#animx.newActor) to call this function indirectly
 
 ## Aliases
 
