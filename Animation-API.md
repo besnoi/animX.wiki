@@ -10,7 +10,7 @@ Updates the animation! You would normally never update an animation manually and
 
 Renders the Animation based on given parameters. Basically [`love.draw`](https://love2d.org/wiki/love.draw) parameters starting from `x`!
 
-### `animation=Animation:addFrame(x,y,w,h,delay)
+### `animation=Animation:addFrame(x,y,w,h,delay)`
 
 The addFrame concept was stolen from BartBes' animation library. Anyways what this func does is create a new quad and associate it with the given animation. The frame would be appended to the last of the framelist!
 
