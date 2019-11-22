@@ -2,6 +2,7 @@ Welcome to animX wiki! To help you not get lost here's the table of contents:-
 
 # Table of Contents
 
+- [Getting Started](#getting-started)
 - [How animX works?](#how-animx-works)
 - Basic Terminology
 	- [Animation Object](#animation-instance)
@@ -14,6 +15,36 @@ Welcome to animX wiki! To help you not get lost here's the table of contents:-
 	- [animX.newActor](Base-API#animx.newAnimation)
 	- [Actor API](Actor-API)
 	- [Animation API](Animation-API)
+
+### Getting Started
+
+First require the package:-
+```lua
+animx=require 'animx'
+```
+Then update animx in `love.update`:-
+```lua
+function love.update(dt)
+    animx.update(dt)
+    --rest of your code here
+end
+```
+
+And now just for illustration here's an example code:- (here's the [image](../Examples/Getting%20Started/walk.png))
+```lua
+animx=require 'animx'
+
+mushroomAnim=animx.newAnimation{
+	img='walk.png',
+	noOfFrames=4
+}:loop()
+
+function love.draw()
+	mushroomAnim:draw(368,268)
+end
+```
+
+Notice we don't update animx because by default animx overrides `love.update` with `animx.update`! Only when you have something else in `love.update` do you really have to update animx!
 
 ### How animX works?
 
