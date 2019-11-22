@@ -30,7 +30,7 @@ function love.update(dt)
 end
 ```
 
-And now just for illustration here's an example code:- (here's the [image](../Examples/Getting%20Started/walk.png))
+And now just for illustration here's an example code:- (here's the [image](../blob/master/Examples/Getting%20Started/walk.png))
 ```lua
 animx=require 'animx'
 
